@@ -1,4 +1,8 @@
 clonando repositório
+<<<<<<< HEAD
 git branch atv1
 git branch atv2
 git switch atv1
+=======
+criando branch
+>>>>>>> dev
