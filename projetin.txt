@@ -1,1 +1,4 @@
-clonando repositorio
+clonando repositório
+git branch atv1
+git branch atv2
+git switch atv1
