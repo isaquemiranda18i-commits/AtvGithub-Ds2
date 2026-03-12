@@ -1,2 +1,3 @@
 clonando repositório
 criando branch
+fazendo github
